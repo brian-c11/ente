@@ -1475,6 +1475,14 @@
   "searchCaptionEmptySection": "Thêm mô tả như \"#phượt\" trong thông tin ảnh để tìm nhanh thấy chúng ở đây",
   "language": "Ngôn ngữ",
   "selectLanguage": "Chọn ngôn ngữ",
+  "noLocation": "Không có địa điểm",
+  "@noLocation": {
+    "description": "Search result label for files owned by the user with missing location metadata"
+  },
+  "noLocationTag": "Không có thẻ địa điểm",
+  "@noLocationTag": {
+    "description": "Search result label for files that do not have a manual location tag"
+  },
   "locationName": "Tên vị trí",
   "addLocation": "Thêm vị trí",
   "groupNearbyPhotos": "Nhóm ảnh gần nhau",
